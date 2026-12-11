@@ -1,0 +1,16 @@
+---
+layout: page
+title: Contact
+menu: true
+order: 5
+description: >
+  How to get in touch with Kasper Brandenburg.
+---
+
+# Contact
+
+Feel free to get in touch.
+
+- **Website**: [www.kasperbrandenburg.dk](https://www.kasperbrandenburg.dk)
+- **GitHub**: [kasperbrandenburg](https://github.com/kasperbrandenburg)
+- **Location**: Denmark

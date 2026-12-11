@@ -1,1 +1,70 @@
-theme: jekyll-theme-slate
+remote_theme: hydecorp/hydejack@v9.2.1
+
+plugins:
+  - jekyll-remote-theme
+  - jekyll-feed
+  - jekyll-sitemap
+  - jekyll-paginate
+  - jekyll-seo-tag
+  - jekyll-include-cache
+
+# Site settings
+lang: en
+title: "Kasper Brandenburg"
+description: "Personal site of Kasper Brandenburg"
+tagline: "Family, cyber security, gaming, CrossFit, motorcycles and travel"
+keywords: ["Kasper Brandenburg", "family", "cyber security", "gaming", "crossfit", "motorcycles", "travel", "Denmark"]
+url: "https://www.kasperbrandenburg.dk"
+baseurl: ""
+
+# Blog
+blog_url: /blog/
+paginate: 10
+paginate_path: /blog/:num/
+
+# Menu
+menu:
+  - title: Home
+    url: /
+  - title: About
+    url: /about/
+  - title: Projects
+    url: /projects/
+  - title: Blog
+    url: /blog/
+  - title: Contact
+    url: /contact/
+
+# Author
+author:
+  name: Kasper Brandenburg
+  email: # Add your email if you want
+  social:
+    github: kasperbrandenburg
+
+# Theme settings
+accent_image:
+  background: 'linear-gradient(to bottom, #193747 0%, #233e4c 30%, #3c929e 100%)'
+accent_color: '#4fb3d9'
+theme_color: '#193747'
+
+# Sidebar
+sidebar:
+  sticky: true
+
+# Comments
+disqus: false
+comments: false
+
+# Google Analytics (uncomment if needed)
+# google_analytics: UA-XXXXXXXX-X
+
+# SEO settings
+twitter:
+  username: # your twitter handle
+  
+# Legal
+copyright: "© 2025 Kasper Brandenburg. All rights reserved."
+
+# Build settings  
+markdown: kramdown
