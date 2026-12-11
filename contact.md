@@ -1,5 +1,6 @@
 ---
 layout: page
+permalink: /contact/
 title: Contact
 menu: true
 order: 5
