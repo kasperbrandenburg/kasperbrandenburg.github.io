@@ -1,48 +1,40 @@
 ---
-layout: about
+layout: page
 title: About
 menu: true
 order: 2
 description: >
-  About Kasper Brandenburg - Cybersecurity researcher based in Denmark specializing in 
-  vulnerability research and responsible disclosure.
+  About Kasper Brandenburg: family, cyber security, gaming, CrossFit, motorcycles and travel.
 ---
 
-# About Kasper Brandenburg
+# About me
 
-## Professional Background
+I'm Kasper Brandenburg, based in Denmark.
 
-I am a cybersecurity researcher based in Denmark with a focus on:
+## Family
 
-- **Vulnerability Research**: Discovering and responsibly disclosing security vulnerabilities
-- **Security Analysis**: Analyzing security trends and emerging threats
-- **Technical Documentation**: Creating comprehensive guides and documentation
+Family comes first. It's the most important part of my life, and my other interests fit around it.
 
-## Expertise Areas
+## Cyber security
 
-### Security Research
-- Web application security
-- Network security analysis
-- Vulnerability assessment
-- Responsible disclosure practices
+I'm interested in cyber security and enjoy keeping up with how it evolves.
 
-### Technical Skills
-- Security testing methodologies
-- Threat analysis and modeling
-- Security documentation
-- Risk assessment
+## Gaming
 
-## Contact Information
+Gaming is one of the ways I relax and have fun.
 
-For professional inquiries, security research collaboration, or vulnerability reports:
+## CrossFit
 
-- **Email**: Available through secure channels (see contact page)
-- **Website**: [www.kasperbrandenburg.dk](https://www.kasperbrandenburg.dk)
+I enjoy CrossFit for the challenge and the discipline it brings.
 
-## Responsible Disclosure
+## Motorcycles
 
-I follow responsible disclosure practices for all security vulnerabilities discovered during research. If you need to report a security issue, please use the appropriate channels outlined in the contact section.
+I love motorcycles and being out on the road.
+
+## Traveling
+
+I like to travel and discover new places and cultures.
 
 ---
 
-*This page is part of my knowledge base hosted on GitHub Pages.*
+Want to get in touch? Head over to the [contact page](/contact/).

@@ -9,9 +9,9 @@ plugins:
 # Site settings
 lang: en
 title: "Kasper Brandenburg"
-description: "Knowledge Base & Security Research"
-tagline: "Cybersecurity Research & Vulnerability Disclosures"
-keywords: ["cybersecurity", "security research", "vulnerability disclosure", "Denmark"]
+description: "Personal site of Kasper Brandenburg"
+tagline: "Family, cyber security, gaming, CrossFit, motorcycles and travel"
+keywords: ["Kasper Brandenburg", "family", "cyber security", "gaming", "crossfit", "motorcycles", "travel", "Denmark"]
 url: "https://www.kasperbrandenburg.dk"
 baseurl: ""
 
@@ -20,20 +20,16 @@ blog_url: /blog/
 paginate: 10
 paginate_path: /blog/:num/
 
-# Collections
-collections:
-  advisories:
-    permalink: /advisories/:name/
-    output: true
-
 # Menu
 menu:
   - title: Home
     url: /
   - title: About
     url: /about/
-  - title: Security Advisories
-    url: /advisories/
+  - title: Projects
+    url: /projects/
+  - title: Blog
+    url: /blog/
   - title: Contact
     url: /contact/
 
@@ -54,7 +50,7 @@ theme_color: '#193747'
 sidebar:
   sticky: true
 
-# Comments (disabled for security site)
+# Comments
 disqus: false
 comments: false
 
