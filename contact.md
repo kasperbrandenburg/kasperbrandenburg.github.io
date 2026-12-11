@@ -14,4 +14,5 @@ Feel free to get in touch.
 
 - **Website**: [www.kasperbrandenburg.dk](https://www.kasperbrandenburg.dk)
 - **GitHub**: [kasperbrandenburg](https://github.com/kasperbrandenburg)
+- **LinkedIn**: [kasper-brandenburg](https://www.linkedin.com/in/kasper-brandenburg-4993a733)
 - **Location**: Denmark
