@@ -1,5 +1,5 @@
 ---
-layout: welcome
+layout: home
 title: Kasper Brandenburg
 description: >
   The personal site of Kasper Brandenburg, from Denmark. Family first, then cyber security,
